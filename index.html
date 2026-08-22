@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devisha KC — Jr. SEO Executive</title>
+    <meta
+      name="description"
+      content="Jr. SEO Executive in Lalitpur, Nepal. Keyword research, on-page and technical SEO, and content optimisation for travel and tourism brands."
+    />
+    <script>
+      (function () {
+        const stored = localStorage.getItem("theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (stored === "dark" || (!stored && prefersDark)) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Outfit", "ui-sans-serif", "system-ui", "sans-serif"],
+              display: ["Syne", "ui-sans-serif", "system-ui", "sans-serif"],
+              grotesk: ["Space Grotesk", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            colors: {
+              ink: "#0c1222",
+              mist: "#f4f1ea",
+              accent: {
+                DEFAULT: "#0f766e",
+                light: "#14b8a6",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        transition: background-color 0.35s ease, color 0.35s ease;
+      }
+      .theme-knob {
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .dark .theme-knob {
+        transform: translateX(1.25rem);
+      }
+      .skill-tag {
+        cursor: default;
+        transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      }
+      .skill-tag:hover {
+        transform: translateY(-3px);
+        background-color: #0f766e;
+        border-color: #0f766e;
+        color: #fff;
+        box-shadow: 0 10px 18px -8px rgba(15, 118, 110, 0.55);
+      }
+      .dark .skill-tag:hover {
+        background-color: #14b8a6;
+        border-color: #14b8a6;
+        color: #0c1222;
+        box-shadow: 0 10px 18px -8px rgba(20, 184, 166, 0.45);
+      }
+      .logo-mark {
+        height: 3.25rem;
+        width: auto;
+        object-fit: contain;
+        filter: brightness(0);
+        transition: filter 0.35s ease, opacity 0.35s ease;
+      }
+      .dark .logo-mark {
+        filter: brightness(0) invert(1);
+      }
+      .logo-mark:hover {
+        filter: brightness(0) invert(0.28) sepia(1) saturate(6) hue-rotate(135deg);
+      }
+      .dark .logo-mark:hover {
+        filter: brightness(0) invert(1) sepia(0.35) saturate(4) hue-rotate(125deg);
+      }
+      .marquee {
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+        mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+      }
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: marquee-scroll 32s linear infinite;
+      }
+      .marquee:hover .marquee-track {
+        animation-play-state: paused;
+      }
+      @keyframes marquee-scroll {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .marquee-track {
+          animation: none;
+          flex-wrap: wrap;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-mist text-ink font-sans antialiased dark:bg-ink dark:text-zinc-100">
+    <nav class="fixed inset-x-0 top-0 z-50 border-b border-zinc-200/70 bg-mist/80 backdrop-blur-md dark:border-white/10 dark:bg-ink/80">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-2">
+        <a href="#home" class="flex items-center" aria-label="Devisha KC home">
+          <img src="images/logo-solid.png" alt="DEVISHA" class="logo-mark" />
+        </a>
+        <ul class="hidden items-center gap-8 text-sm font-medium text-zinc-600 dark:text-zinc-300 md:flex">
+          <li><a class="transition hover:text-accent dark:hover:text-accent-light" href="#home">Home</a></li>
+          <li><a class="transition hover:text-accent dark:hover:text-accent-light" href="#about">About</a></li>
+          <li><a class="transition hover:text-accent dark:hover:text-accent-light" href="#work">Work</a></li>
+          <li><a class="transition hover:text-accent dark:hover:text-accent-light" href="#contact">Contact</a></li>
+        </ul>
+        <div class="flex items-center gap-3">
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            class="flex h-7 w-12 items-center rounded-full bg-zinc-300 p-1 dark:bg-zinc-700"
+          >
+            <span class="theme-knob flex h-5 w-5 items-center justify-center rounded-full bg-white text-[10px] shadow-sm dark:bg-ink">
+              <svg id="icon-sun" class="h-3.5 w-3.5 text-amber-500 dark:hidden" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M10 3a1 1 0 011 1v1a1 1 0 11-2 0V4a1 1 0 011-1zm0 11a4 4 0 100-8 4 4 0 000 8zm8-4a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM4 10a1 1 0 01-1 1H2a1 1 0 110-2h1a1 1 0 011 1zm11.657 5.657a1 1 0 01-1.414 0l-.707-.707a1 1 0 011.414-1.414l.707.707a1 1 0 010 1.414zM6.464 6.464a1 1 0 01-1.414 0l-.707-.707A1 1 0 015.757 4.343l.707.707a1 1 0 010 1.414zm8.486-2.121a1 1 0 010 1.414l-.707.707A1 1 0 0112.829 5.05l.707-.707a1 1 0 011.414 0zM5.05 12.829a1 1 0 010 1.414l-.707.707A1 1 0 012.929 13.536l.707-.707a1 1 0 011.414 0z" />
+              </svg>
+              <svg id="icon-moon" class="hidden h-3.5 w-3.5 text-teal-300 dark:block" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+              </svg>
+            </span>
+          </button>
+          <button id="menu-btn" class="md:hidden" type="button" aria-label="Open menu">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-zinc-200 px-5 py-4 dark:border-white/10 md:hidden">
+        <ul class="space-y-3 text-sm font-medium">
+          <li><a class="block py-1" href="#home">Home</a></li>
+          <li><a class="block py-1" href="#about">About</a></li>
+          <li><a class="block py-1" href="#work">Work</a></li>
+          <li><a class="block py-1" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home" class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-20 md:grid-cols-2 md:pt-28">
+      <div>
+        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-accent dark:text-accent-light">
+          Jr. SEO Executive
+        </p>
+        <h1 class="font-grotesk text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
+          Hi, I’m Devisha KC
+        </h1>
+        <p class="mt-6 max-w-lg text-lg leading-relaxed text-zinc-600 dark:text-zinc-300">
+          Helping brands climb search results and turn organic traffic into real growth.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a
+            href="#work"
+            class="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-teal-900/20 transition hover:bg-teal-800 dark:bg-accent-light dark:text-ink dark:hover:bg-teal-300"
+          >
+            View selected work
+          </a>
+          <a href="#contact" class="text-sm font-semibold text-zinc-700 underline-offset-4 hover:underline dark:text-zinc-200">
+            Get in touch
+          </a>
+        </div>
+      </div>
+      <div class="relative mx-auto w-full max-w-md">
+        <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-teal-200/70 via-transparent to-amber-100/80 dark:from-teal-500/20 dark:to-amber-400/10"></div>
+        <img
+          src="images/portrait.png"
+          alt="Portrait of Devisha KC"
+          class="relative aspect-square w-full rounded-[1.75rem] object-cover object-top shadow-2xl"
+        />
+      </div>
+    </section>
+
+    <section id="about" class="border-y border-zinc-200/80 bg-white/60 py-20 dark:border-white/10 dark:bg-white/5">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="mt-10 grid gap-10 lg:grid-cols-10 lg:gap-12">
+          <div class="lg:col-span-7">
+            <p class="text-sm font-semibold uppercase tracking-[0.2em] text-accent dark:text-accent-light">About me</p>
+            <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">SEO with a CSIT foundation</h2>
+            <div class="mt-6 space-y-5 leading-relaxed text-zinc-600 dark:text-zinc-300">
+            <p>
+              I’m Devisha KC, a Jr. SEO Executive currently at Y SEO and a BSc. CSIT student at Tribhuvan University. My work spans keyword research, on-page, off-page, technical and local SEO — including Google Business Profile management — for clients across travel, trekking and digital marketing agencies.
+            </p>
+            <p>
+              I rely on Google Search Console, Google Analytics, SEMrush and Ahrefs to track performance and guide improvements, and my CSIT background gives me extra knowledge of Python and JavaScript — helping me bridge the gap between marketing and development teams.
+            </p>
+            </div>
+          </div>
+          <aside class="lg:col-span-3">
+            <h3 class="text-sm font-semibold uppercase tracking-[0.2em] text-accent dark:text-accent-light">Educational Background</h3>
+            <dl class="mt-4 divide-y divide-zinc-200 border-y border-zinc-200 dark:divide-white/10 dark:border-white/10">
+              <div class="py-3">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Degree</dt>
+                <dd class="mt-1 text-sm font-medium leading-relaxed">BSc. CSIT — Bachelor of Science in Computer Science and Information Technology</dd>
+              </div>
+              <div class="py-3">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-400">University</dt>
+                <dd class="mt-1 text-sm font-medium">Tribhuvan University</dd>
+              </div>
+              <div class="py-3">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Campus</dt>
+                <dd class="mt-1 text-sm font-medium">Patan Multiple Campus</dd>
+              </div>
+              <div class="py-3">
+                <dt class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Duration</dt>
+                <dd class="mt-1 text-sm font-medium">2022 — 2026</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+        <div class="mt-12">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Skills &amp; tools</h3>
+          <div class="marquee mt-4">
+            <div class="marquee-track">
+              <div class="flex shrink-0 items-center gap-2 pr-2">
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Keyword Research</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">On-Page SEO</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Technical SEO</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Local SEO</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Link Building</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Search Console</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Google Analytics</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">SEMrush</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Ahrefs</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">WordPress</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">HTML / CSS</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">JavaScript</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Python</span>
+              </div>
+              <div class="flex shrink-0 items-center gap-2 pr-2" aria-hidden="true">
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Keyword Research</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">On-Page SEO</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Technical SEO</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Local SEO</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Link Building</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Search Console</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Google Analytics</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">SEMrush</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Ahrefs</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">WordPress</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">HTML / CSS</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">JavaScript</span>
+                <span class="skill-tag rounded-full border border-zinc-200 bg-white px-3 py-1.5 text-sm dark:border-white/15 dark:bg-white/5">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="mx-auto max-w-6xl px-5 py-20">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-accent dark:text-accent-light">Career</p>
+        <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Work Experience</h2>
+      </div>
+      <ol class="relative ml-3 mt-12 space-y-12 border-l border-zinc-200 pl-8 dark:border-white/10 sm:ml-6">
+        <li class="relative">
+          <span class="absolute -left-[25px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-accent bg-accent shadow-[0_0_0_4px_rgba(15,118,110,0.15)] dark:border-accent-light dark:bg-accent-light dark:shadow-[0_0_0_4px_rgba(20,184,166,0.15)]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+            <h3 class="font-display text-xl font-bold">Junior SEO Executive</h3>
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent dark:border-accent-light/30 dark:bg-accent-light/10 dark:text-accent-light">
+              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path stroke-linecap="round" d="M8 3v4M16 3v4M3 11h18"/></svg>
+              Mar 2025 — Present
+            </span>
+          </div>
+          <p class="mt-1 text-sm font-medium text-zinc-500 dark:text-zinc-400">Y SEO · Remote · 1 yr 5 mos · Current role</p>
+          <ul class="mt-4 space-y-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-light"></span><span>Researched keywords, analysed search intent, and planned SEO blog content for trek agency and digital marketing clients.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-light"></span><span>Handled on-page optimisation for a trek agency — meta tags, headings, internal linking, and page structure — to grow organic and booking-intent traffic.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-light"></span><span>Managed local SEO and Google Business Profile for a digital marketing agency, including GBP optimisation and location-based keyword targeting.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-light"></span><span>Tracked site health and performance across clients using Google Search Console, Analytics, and SEMrush — fixing crawl issues and monitoring rankings regularly.</span></li>
+          </ul>
+        </li>
+        <li class="relative">
+          <span class="absolute -left-[25px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-zinc-300 bg-mist dark:border-zinc-600 dark:bg-ink"></span>
+          <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+            <h3 class="font-display text-xl font-bold">SEO Intern</h3>
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:border-white/15 dark:bg-white/5 dark:text-zinc-400">
+              <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path stroke-linecap="round" d="M8 3v4M16 3v4M3 11h18"/></svg>
+              Apr 2024 — Jul 2024
+            </span>
+          </div>
+          <p class="mt-1 text-sm font-medium text-zinc-500 dark:text-zinc-400">Digital Mastery Nepal · Onsite · 4 mos</p>
+          <ul class="mt-4 space-y-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-600"></span><span>Assisted with on-page and off-page SEO activities for client websites.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-600"></span><span>Performed keyword research and SEO content writing for blogs.</span></li>
+            <li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-300 dark:bg-zinc-600"></span><span>Used SEMrush and Google Search Console to track indexing and rankings.</span></li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="work" class="mx-auto max-w-6xl px-5 py-20">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-accent dark:text-accent-light">Case studies</p>
+        <h2 class="mt-3 font-display text-3xl font-bold sm:text-4xl">Recent Work</h2>
+        <p class="mt-4 text-lg leading-relaxed text-zinc-600 dark:text-zinc-300">
+          A selection of SEO projects I’ve worked on across technical SEO, travel, content optimisation and local search.
+        </p>
+      </div>
+      <div id="work-grid" class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
+
+    <footer id="contact" class="border-t border-zinc-200 bg-ink text-zinc-100 dark:border-white/10">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2">
+        <div>
+          <h2 class="font-display text-3xl font-bold">Let’s improve your search visibility.</h2>
+          <p class="mt-4 max-w-md text-zinc-400">
+            Open to SEO roles and collaborations — available to work remotely or onsite with any agency.
+          </p>
+        </div>
+        <div class="space-y-4 text-sm">
+          <a class="block font-medium hover:text-accent-light" href="mailto:devishakc.21@gmail.com">devishakc.21@gmail.com</a>
+          <p class="text-zinc-400">Lalitpur, Nepal</p>
+          <div class="flex items-center gap-3 pt-2">
+            <a
+              href="https://www.facebook.com/deevsha.xhettri/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              class="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-zinc-200 transition hover:border-accent-light hover:text-accent-light"
+            >
+              <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12.07C22 6.48 17.52 2 11.93 2S2 6.48 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.02H7.9v-2.91h2.54V9.84c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.91h-2.34V22c4.78-.75 8.44-4.91 8.44-9.93z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/devisha-kc-6310a0288"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              class="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-zinc-200 transition hover:border-accent-light hover:text-accent-light"
+            >
+              <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 11-.01-4.12 2.06 2.06 0 01.01 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45C23.2 24 24 23.22 24 22.27V1.73C24 .77 23.2 0 22.22 0z" />
+              </svg>
+            </a>
+            <a
+              href="https://x.com/Kc66108devi"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+              class="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-zinc-200 transition hover:border-accent-light hover:text-accent-light"
+            >
+              <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.24 2H21.5l-7.5 8.57L22.5 22h-6.59l-5.16-6.74L5.2 22H1.92l8.03-9.17L1.5 2h6.76l4.66 6.17L18.24 2zm-1.16 18h1.81L7 3.9H5.06L17.08 20z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mx-auto flex max-w-6xl items-center justify-between border-t border-white/10 px-5 py-6 text-xs text-zinc-500">
+        <span>© 2026 Devisha KC</span>
+        <a href="#home" class="hover:text-zinc-300">Back to top</a>
+      </div>
+    </footer>
+
+    <script>
+      const root = document.documentElement;
+      const toggle = document.getElementById("theme-toggle");
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      toggle.addEventListener("click", () => {
+        const isDark = root.classList.toggle("dark");
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+      });
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+      });
+    </script>
+
+    <script>
+      const CASE_STUDIES = [
+        {
+          id: "construction-agency-seo",
+          number: "01",
+          status: "Ongoing",
+          live: true,
+          timeline: "Aug 2026 — Present",
+          title: "Construction Agency SEO",
+          description:
+            "Ongoing SEO work focused on improving website structure, on-page elements and technical search performance for a construction agency.",
+          tags: ["On-Page SEO", "Technical SEO", "Keyword Research"],
+          visual: {
+            bg: "bg-gradient-to-br from-amber-100 via-orange-50 to-zinc-100 dark:from-amber-500/15 dark:via-transparent dark:to-white/5",
+            icon: "building",
+          },
+          problem: [
+            "The construction agency’s website needed stronger foundations in how its pages were structured, optimised and delivered to search engines.",
+            "[Specific problem details — audit findings, affected pages and technical issues — will be added here.]",
+          ],
+          approach: [
+            "Improving overall website structure so key pages are easier for search engines to crawl and understand.",
+            "Refining on-page elements such as page titles, headings and content structure.",
+            "Identifying and addressing technical issues affecting search performance.",
+          ],
+          contribution: [
+            "I worked on on-page optimisation across the agency’s key pages.",
+            "I contributed to technical SEO checks and improvements.",
+            "[My exact day-to-day responsibilities will be detailed here.]",
+          ],
+          resultsNote:
+            "This project is ongoing — verified results will be documented here as they become available. Where measurable data isn’t available, this section will highlight qualitative outcomes instead.",
+          tools: [],
+        },
+        {
+          id: "trek-agency-seo",
+          number: "02",
+          status: "Previous project",
+          live: false,
+          timeline: "Feb 2026 — Jul 2026",
+          title: "Trek Agency SEO",
+          description:
+            "SEO optimisation for a trek agency focused on search intent, relevant travel keywords and booking-focused organic visibility.",
+          tags: ["On-Page SEO", "Keyword Research", "Content Optimisation"],
+          visual: {
+            bg: "bg-gradient-to-br from-teal-100 via-emerald-50 to-cyan-50 dark:from-teal-500/15 dark:via-transparent dark:to-cyan-500/10",
+            icon: "mountain",
+          },
+          problem: [
+            "The trek agency wanted to be found by travellers searching for treks and travel experiences, particularly those closer to making a booking.",
+            "[Specific problem details will be added here.]",
+          ],
+          approach: [
+            "Keyword research around treks, destinations and travel topics.",
+            "Analysing search intent behind travel and booking-related queries.",
+            "Optimising on-page elements across service and content pages.",
+            "Improving existing content to better match what searchers were looking for.",
+          ],
+          contribution: [
+            "I carried out keyword research and search-intent analysis.",
+            "I worked on on-page optimisation for key pages.",
+            "I contributed to content optimisation on published pages.",
+            "[Further detail on pages worked on will be added here.]",
+          ],
+          resultsNote:
+            "Verified outcomes will be documented here once confirmed. Where measurable data isn’t available, this section will highlight qualitative outcomes instead.",
+          tools: [],
+        },
+        {
+          id: "local-seo-agency",
+          number: "03",
+          status: "Previous project",
+          live: false,
+          timeline: "Mar 2025 — Dec 2025",
+          title: "Digital Marketing Agency — Local SEO",
+          description:
+            "Local SEO work focused on Google Business Profile optimisation, location-based keyword targeting and search performance.",
+          tags: ["Local SEO", "Google Business Profile", "Keyword Targeting"],
+          visual: {
+            bg: "bg-gradient-to-br from-sky-100 via-blue-50 to-indigo-50 dark:from-sky-500/15 dark:via-transparent dark:to-indigo-500/10",
+            icon: "pin",
+          },
+          problem: [
+            "Visibility in local search results and Google Maps was central to connecting the business with nearby customers.",
+            "[Specific problem details will be added here.]",
+          ],
+          approach: [
+            "Optimising the Google Business Profile for local discovery.",
+            "Researching and targeting location-based keywords.",
+            "Monitoring local search performance over time.",
+          ],
+          contribution: [
+            "I handled local SEO tasks, including Google Business Profile optimisation.",
+            "I worked on location-based keyword targeting.",
+            "I tracked and reviewed local search performance.",
+          ],
+          resultsNote:
+            "Verified outcomes will be documented here once confirmed. Where measurable data isn’t available, this section will highlight qualitative outcomes instead.",
+          tools: [],
+        },
+      ];
+
+      const ICONS = {
+        building:
+          '<svg class="h-20 w-20" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 12h.01M9 15h.01M12 9h.01M12 12h.01M12 15h.01M15 12h.01M15 15h.01M12 21v-3"/></svg>',
+        mountain:
+          '<svg class="h-20 w-20" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true"><circle cx="17.5" cy="6" r="2"/><path stroke-linecap="round" stroke-linejoin="round" d="m2 20 6.5-11L13 16l2.5-4L22 20H2z"/></svg>',
+        pin:
+          '<svg class="h-20 w-20" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+      };
+
+      function tagChips(tags) {
+        return tags
+          .map(
+            (t) =>
+              `<span class="rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs font-medium text-zinc-600 dark:border-white/15 dark:bg-white/5 dark:text-zinc-300">${t}</span>`
+          )
+          .join("");
+      }
+
+      function statusPill(live) {
+        return live
+          ? '<span class="inline-flex items-center gap-1.5 rounded-full bg-white/85 px-3 py-1 text-xs font-semibold text-teal-700 shadow-sm backdrop-blur dark:bg-ink/70 dark:text-teal-300"><span class="h-1.5 w-1.5 animate-pulse rounded-full bg-teal-500"></span>Ongoing</span>'
+          : '<span class="rounded-full bg-white/85 px-3 py-1 text-xs font-semibold text-zinc-500 shadow-sm backdrop-blur dark:bg-ink/70 dark:text-zinc-400">Previous project</span>';
+      }
+
+      function cardHTML(cs) {
+        return `
+          <article class="case-card group flex cursor-pointer flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:shadow-xl dark:border-white/10 dark:bg-white/5" data-case="${cs.id}">
+            <div class="relative aspect-[16/10] overflow-hidden ${cs.visual.bg}">
+              <div class="absolute inset-0 flex items-center justify-center text-zinc-400/60 transition-transform duration-500 group-hover:scale-110 dark:text-white/25">
+                ${ICONS[cs.visual.icon]}
+              </div>
+              <span class="absolute right-4 top-4">${statusPill(cs.live)}</span>
+              <span class="pointer-events-none absolute -bottom-5 left-5 font-display text-8xl font-extrabold leading-none text-ink/5 dark:text-white/10">${cs.number}</span>
+              <span class="absolute left-5 top-4 font-display text-sm font-bold tracking-widest text-zinc-400 dark:text-white/40">${cs.number}</span>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="font-display text-xl font-bold leading-snug">${cs.title}</h3>
+              <p class="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path stroke-linecap="round" d="M8 3v4M16 3v4M3 11h18"/></svg>
+                ${cs.timeline}
+              </p>
+              <p class="mt-3 flex-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">${cs.description}</p>
+              <div class="mt-4 flex flex-wrap gap-2">${tagChips(cs.tags)}</div>
+              <button
+                type="button"
+                class="mt-6 inline-flex items-center gap-2 self-start rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-800 dark:bg-accent-light dark:text-ink dark:hover:bg-teal-300"
+              >
+                View Case Study
+                <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              </button>
+            </div>
+          </article>`;
+      }
+
+      function sectionHeading(num, label) {
+        return `
+          <div class="flex items-center gap-3">
+            <span class="font-display text-sm font-bold text-accent dark:text-accent-light">${num}</span>
+            <h4 class="text-sm font-bold uppercase tracking-wider">${label}</h4>
+            <span class="h-px flex-1 bg-zinc-200 dark:border-white/10 dark:bg-white/10"></span>
+          </div>`;
+      }
+
+      function bulletList(items) {
+        return `<ul class="mt-4 space-y-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+          ${items.map((i) => `<li class="flex gap-3"><span aria-hidden="true" class="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent dark:bg-accent-light"></span><span>${i}</span></li>`).join("")}
+        </ul>`;
+      }
+
+      function paragraphs(items) {
+        return items.map((p) => `<p class="mt-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300 first-of-type:mt-0">${p}</p>`).join("");
+      }
+
+      function resultBoxes() {
+        const slots = ["Organic Traffic Result", "Ranking/Keyword Result", "Impression/Click Result", "Other Verified Result"];
+        return `<div class="mt-4 grid gap-3 sm:grid-cols-2">
+          ${slots
+            .map(
+              (s) => `<div class="rounded-2xl border border-dashed border-zinc-300 bg-zinc-50 p-4 dark:border-white/15 dark:bg-white/5">
+                <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">${s}</p>
+                <p class="mt-1 font-display text-base font-bold text-zinc-400 dark:text-zinc-500">[To be added]</p>
+              </div>`
+            )
+            .join("")}
+        </div>`;
+      }
+
+      function toolsBlock(tools) {
+        if (tools.length === 0) {
+          return '<p class="mt-4 text-sm italic text-zinc-400 dark:text-zinc-500">Tools used on this project will be listed here once confirmed.</p>';
+        }
+        return `<div class="mt-4 flex flex-wrap gap-2">
+          ${tools.map((t) => `<span class="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-semibold text-accent dark:border-accent-light/30 dark:bg-accent-light/10 dark:text-accent-light">${t}</span>`).join("")}
+        </div>`;
+      }
+
+      function modalHTML(cs) {
+        return `
+          <div class="relative h-28 shrink-0 ${cs.visual.bg}">
+            <span class="pointer-events-none absolute bottom-2 left-6 font-display text-7xl font-extrabold leading-none text-ink/5 dark:text-white/10">${cs.number}</span>
+            <button type="button" data-close aria-label="Close case study"
+              class="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-zinc-200/70 bg-white/80 text-zinc-500 backdrop-blur transition hover:bg-white hover:text-ink dark:border-white/15 dark:bg-ink/70 dark:text-zinc-300 dark:hover:bg-ink dark:hover:text-white">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+          </div>
+          <div class="overflow-y-auto p-6 sm:p-8">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-accent dark:text-accent-light">Case study · ${cs.number}</p>
+            <h3 class="mt-2 font-display text-2xl font-bold sm:text-3xl">${cs.title}</h3>
+            <div class="mt-3 flex flex-wrap items-center gap-3">${statusPill(cs.live)}
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+                <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path stroke-linecap="round" d="M8 3v4M16 3v4M3 11h18"/></svg>
+                ${cs.timeline}
+              </span>
+            </div>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300 sm:text-base">${cs.description}</p>
+            <div class="mt-5 flex flex-wrap gap-2">${tagChips(cs.tags)}</div>
+
+            <div class="mt-8 space-y-8">
+              <section>${sectionHeading("01", "Problem")}${paragraphs(cs.problem)}</section>
+              <section>${sectionHeading("02", "Approach")}${bulletList(cs.approach)}</section>
+              <section>${sectionHeading("03", "My Contribution")}${bulletList(cs.contribution)}</section>
+              <section>
+                ${sectionHeading("04", "Results")}
+                ${resultBoxes()}
+                <p class="mt-4 text-xs italic leading-relaxed text-zinc-400 dark:text-zinc-500">${cs.resultsNote}</p>
+              </section>
+              <section>${sectionHeading("05", "Tools")}${toolsBlock(cs.tools)}</section>
+            </div>
+          </div>`;
+      }
+
+      const workGrid = document.getElementById("work-grid");
+      const modal = document.getElementById("case-modal");
+      const panel = document.getElementById("case-panel");
+      let lastFocused = null;
+
+      workGrid.innerHTML = CASE_STUDIES.map(cardHTML).join("");
+
+      function openCase(id) {
+        const cs = CASE_STUDIES.find((c) => c.id === id);
+        if (!cs) return;
+        lastFocused = document.activeElement;
+        panel.innerHTML = modalHTML(cs);
+        panel.scrollTop = 0;
+        modal.classList.remove("opacity-0", "pointer-events-none");
+        panel.classList.remove("translate-y-8", "opacity-0");
+        document.body.style.overflow = "hidden";
+        panel.querySelector("[data-close]").focus();
+      }
+
+      function closeCase() {
+        modal.classList.add("opacity-0", "pointer-events-none");
+        panel.classList.add("translate-y-8", "opacity-0");
+        document.body.style.overflow = "";
+        if (lastFocused) lastFocused.focus();
+      }
+
+      workGrid.addEventListener("click", (e) => {
+        const card = e.target.closest("[data-case]");
+        if (card) openCase(card.dataset.case);
+      });
+
+      modal.addEventListener("click", (e) => {
+        if (e.target.closest("[data-close]") || e.target === modal.querySelector("#case-backdrop")) closeCase();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !modal.classList.contains("opacity-0")) closeCase();
+      });
+    </script>
+  </body>
+</html>
